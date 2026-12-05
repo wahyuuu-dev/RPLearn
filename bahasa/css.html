@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1.0" name="viewport"/><title>CSS - RPLearn</title><link href="../css/style.css" rel="stylesheet"/></head><body class="lesson-page" data-base="../"><header class="navbar"><a class="logo" href="../index.html"><span>RPL</span>earn</a><nav class="nav-menu"><a href="../index.html">Beranda</a>
+<a href="../belajar.html">Belajar</a>
+<a href="../bahasa.html">Bahasa</a>
+<a href="../tools.html">Tools</a>
+<a href="../panduan.html">Panduan</a>
+<a href="../tentang.html">Tentang</a></nav><div class="nav-search"><input autocomplete="off" id="searchInput" placeholder="Cari materi..." type="search"/><div class="search-results" id="searchResults"></div></div><button aria-label="Buka menu" class="menu-btn" id="menuBtn" type="button">☰</button></header><div class="layout">
+<aside class="sidebar" id="sidebar"><div class="sidebar-title"><small>PEMBELAJARAN</small><h3>Materi RPL</h3></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Dasar RPL</button><div class="sidebar-submenu"><a href="../materi/pengenalan-rpl.html">Pengenalan RPL</a><a href="../materi/dasar-pemrograman.html">Dasar Pemrograman</a><a href="../materi/algoritma.html">Algoritma &amp; Flowchart</a><a href="../materi/analisis-sistem.html">Analisis &amp; Perancangan</a><a href="../materi/sdlc.html">SDLC &amp; Metodologi</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Pemrograman</button><div class="sidebar-submenu"><a href="../bahasa/cpp.html">C++</a><a href="../bahasa/python.html">Python</a><a href="../bahasa/dart.html">Dart</a><a href="../materi/pbo-oop.html">PBO / OOP</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Web Development</button><div class="sidebar-submenu"><a href="../bahasa/html.html">HTML</a><a href="../bahasa/css.html">CSS</a><a href="../bahasa/javascript.html">JavaScript</a><a href="../materi/web-development.html">Web Development</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Data &amp; Sistem</button><div class="sidebar-submenu"><a href="../materi/database.html">Database</a><a href="../materi/keamanan-web.html">Keamanan Web</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Desain</button><div class="sidebar-submenu"><a href="../materi/ui-ux.html">UI/UX</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Tools &amp; Praktik</button><div class="sidebar-submenu"><a href="../materi/git-github.html">Git &amp; GitHub</a><a href="../materi/tools-rpl.html">Tools RPL</a><a href="../materi/testing-debugging.html">Testing &amp; Debugging</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Dunia Kerja</button><div class="sidebar-submenu"><a href="../materi/dunia-kerja-rpl.html">Dunia Kerja RPL</a></div></div></aside>
+<main class="main-content"><section class="section"><div class="lesson"><div class="breadcrumb"><a href="../bahasa.html">Bahasa</a><span>/</span><span>CSS</span></div><span class="eyebrow">BAHASA &amp; TEKNOLOGI</span><h1>CSS</h1><p class="lesson-lead">CSS (Cascading Style Sheets) mengatur presentasi halaman HTML, termasuk warna, tipografi, jarak, dan tata letak.</p><div class="lesson-meta"><span>◷ 35–50 menit</span><span>• Dasar</span><span>• Teori &amp; praktik</span></div><div class="lesson-panel"><h2>Target belajar</h2><ul><li>Memahami fungsi dan karakteristik CSS.</li><li>Membaca serta menjelaskan struktur contoh kode.</li><li>Membuat program atau halaman sederhana secara mandiri.</li></ul></div><div class="lesson-section"><h2>Konsep dasar</h2><p>CSS (Cascading Style Sheets) mengatur tampilan elemen HTML, misalnya warna, ukuran teks, jarak, garis tepi, dan tata letak. Aturan CSS umumnya terdiri dari selector yang memilih elemen dan deklarasi properti:nilai di dalam kurung kurawal. Satu aturan dapat memengaruhi banyak elemen yang cocok dengan selector.</p><p>Kesalahan penulisan atau logika merupakan bagian normal dari proses belajar. Baca pesan error, periksa baris terkait, dan ubah kode sedikit demi sedikit.</p></div><div class="lesson-section"><h2>Contoh aturan CSS</h2><pre class="code"><code>.kartu-profil {
+  max-width: 420px;
+  padding: 24px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+}
+
+.kartu-profil h1 {
+  color: #c62828;
+  font-size: 1.5rem;
+}
+
+.tombol {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #c62828;
+  color: white;
+  border-radius: 8px;
+}</code></pre></div><div class="lesson-section"><h2>Cara membaca contoh</h2><p>Selector .kartu-profil memilih elemen yang memiliki class tersebut. max-width membatasi lebar, padding memberi ruang di dalam elemen, border membuat garis tepi, dan border-radius membulatkan sudut. Selector turunan .kartu-profil h1 hanya menargetkan judul h1 di dalam kartu.</p></div><div class="lesson-section"><h2>Konsep lanjutan yang perlu dipelajari</h2><p>Pahami selector, specificity, inheritance, box model, Flexbox, Grid, dan media query. Utamakan layout responsif dan satuan relatif seperti rem serta persentase bila sesuai.</p></div><div class="lesson-section"><h2>Tips praktik</h2><div class="note">Ketik ulang contoh kode, jalankan di lingkungan yang sesuai, ubah satu bagian, lalu amati perubahan hasil. Simpan latihan dengan nama file yang jelas.</div></div><div class="lesson-section">
+<h2>Latihan mandiri</h2><div class="note"><b>Tugas:</b> Buat kartu profil dengan lebar maksimum, padding, border, judul berwarna, dan tombol. Tambahkan media query agar kartu tetap nyaman pada layar sempit.</div></div><section class="lesson-section"><h2>Memahami box model dan layout</h2><p>Setiap elemen pada dasarnya memiliki content, padding, border, dan margin. Box model membantu menjelaskan mengapa ukuran elemen tampak lebih besar daripada lebar kontennya. Flexbox cocok untuk mengatur susunan satu dimensi, sedangkan Grid membantu membuat susunan baris dan kolom.</p><p>Gunakan box-sizing: border-box agar perhitungan lebar lebih mudah diprediksi. Tambahkan media query ketika tata letak perlu berubah pada layar sempit. Hindari mengandalkan posisi tetap untuk seluruh halaman karena ukuran layar dan panjang konten dapat berbeda.</p></section><section aria-labelledby="summary-heading" class="lesson-summary"><h2 id="summary-heading">Ringkasan Materi</h2><ul><li>CSS mengatur tampilan elemen HTML melalui aturan selector dan deklarasi.</li><li>Properti dan nilai menentukan warna, ukuran, jarak, serta bentuk tampilan.</li><li>Box model terdiri dari content, padding, border, dan margin.</li><li>Flexbox dan Grid membantu menyusun layout; media query mendukung tampilan responsif.</li><li>Uji tampilan pada ukuran layar berbeda dan gunakan aturan yang konsisten.</li></ul></section><div aria-label="Navigasi materi" class="lesson-nav"><span><a href="html.html">← HTML</a></span><span><a href="javascript.html">JavaScript →</a></span></div></div></section></main></div><footer><h2>RPLearn</h2><p>Belajar Rekayasa Perangkat Lunak dengan Lebih Mudah</p><strong>RPLearn — Developed by Wahyu</strong></footer><script src="../js/script.js"></script></body></html>
