@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1.0" name="viewport"/><title>Dasar-Dasar Pemrograman - RPLearn</title><link href="../css/style.css" rel="stylesheet"/></head><body class="lesson-page" data-base="../"><header class="navbar"><a class="logo" href="../index.html"><span>RPL</span>earn</a><nav class="nav-menu"><a href="../index.html">Beranda</a>
+<a href="../belajar.html">Belajar</a>
+<a href="../bahasa.html">Bahasa</a>
+<a href="../tools.html">Tools</a>
+<a href="../panduan.html">Panduan</a>
+<a href="../tentang.html">Tentang</a></nav><div class="nav-search"><input autocomplete="off" id="searchInput" placeholder="Cari materi..." type="search"/><div class="search-results" id="searchResults"></div></div><button aria-label="Buka menu" class="menu-btn" id="menuBtn" type="button">☰</button></header><div class="layout">
+<aside class="sidebar" id="sidebar"><div class="sidebar-title"><small>PEMBELAJARAN</small><h3>Materi RPL</h3></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Dasar RPL</button><div class="sidebar-submenu"><a href="../materi/pengenalan-rpl.html">Pengenalan RPL</a><a href="../materi/dasar-pemrograman.html">Dasar Pemrograman</a><a href="../materi/algoritma.html">Algoritma &amp; Flowchart</a><a href="../materi/analisis-sistem.html">Analisis &amp; Perancangan</a><a href="../materi/sdlc.html">SDLC &amp; Metodologi</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Pemrograman</button><div class="sidebar-submenu"><a href="../bahasa/cpp.html">C++</a><a href="../bahasa/python.html">Python</a><a href="../bahasa/dart.html">Dart</a><a href="../materi/pbo-oop.html">PBO / OOP</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Web Development</button><div class="sidebar-submenu"><a href="../bahasa/html.html">HTML</a><a href="../bahasa/css.html">CSS</a><a href="../bahasa/javascript.html">JavaScript</a><a href="../materi/web-development.html">Web Development</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Data &amp; Sistem</button><div class="sidebar-submenu"><a href="../materi/database.html">Database</a><a href="../materi/keamanan-web.html">Keamanan Web</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Desain</button><div class="sidebar-submenu"><a href="../materi/ui-ux.html">UI/UX</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Tools &amp; Praktik</button><div class="sidebar-submenu"><a href="../materi/git-github.html">Git &amp; GitHub</a><a href="../materi/tools-rpl.html">Tools RPL</a><a href="../materi/testing-debugging.html">Testing &amp; Debugging</a></div></div>
+<div class="sidebar-group"><button class="sidebar-main" type="button">Dunia Kerja</button><div class="sidebar-submenu"><a href="../materi/dunia-kerja-rpl.html">Dunia Kerja RPL</a></div></div></aside>
+<main class="main-content"><section class="section"><div class="lesson"><div class="breadcrumb"><a href="../belajar.html">Belajar</a><span>/</span><span>Dasar-Dasar Pemrograman</span></div><span class="eyebrow">MATERI RPL · PEMULA</span><h1>Dasar-Dasar Pemrograman</h1><p class="lesson-lead">Pemrograman adalah kegiatan menyusun instruksi agar komputer mengolah data dan menghasilkan keluaran. Dasar-dasar berikut menjadi fondasi sebelum mempelajari bahasa pemrograman tertentu.</p><div class="lesson-meta"><span>◷ 25–35 menit</span><span>• Tingkat Pemula</span></div><section class="lesson-panel"><h2>Tujuan pembelajaran</h2><ul><li>Memahami alur input–process–output.</li><li>Mengenali variabel, tipe data, dan operator.</li><li>Menggunakan percabangan dan perulangan.</li><li>Memahami fungsi dan mencoba membaca kode sederhana.</li></ul></section><section class="lesson-section"><h2>1. Cara kerja program: input, process, output</h2>
+<p>Program adalah sekumpulan instruksi yang ditulis secara teratur agar komputer melakukan tugas tertentu. Banyak program dapat dipahami melalui pola <b>input–process–output (IPO)</b>.</p>
+<ul><li><b>Input:</b> data yang diterima program, misalnya nama, harga barang, atau nilai ujian.</li><li><b>Process:</b> langkah untuk mengolah data, misalnya menghitung jumlah atau memeriksa suatu kondisi.</li><li><b>Output:</b> hasil yang ditampilkan atau disimpan, misalnya total pembayaran atau status kelulusan.</li></ul>
+<p><b>Contoh kasus — menghitung total belanja:</b> pengguna memasukkan harga satu barang dan jumlah barang. Program mengalikan keduanya, kemudian menampilkan total pembayaran.</p>
+<pre class="code"><code>harga = 12000
+jumlah = 3
+total = harga * jumlah
+Tampilkan total</code></pre>
+<p>Hasil perhitungan adalah Rp36.000. Pada contoh ini, harga dan jumlah merupakan input, perkalian merupakan proses, sedangkan total merupakan output.</p></section>
+<section class="lesson-section"><h2>2. Variabel, konstanta, dan tipe data</h2>
+<p><b>Variabel</b> adalah nama untuk menyimpan nilai yang dapat digunakan dan, jika diperlukan, diubah selama program berjalan. Bayangkan variabel seperti kotak berlabel: label menunjukkan informasi yang disimpan, sedangkan isi kotak adalah nilainya.</p>
+<pre class="code"><code>int umur = 16;
+double rataRata = 87.5;
+string nama = "Dina";
+bool sudahLulus = true;</code></pre>
+<p>Contoh di atas menggunakan sintaks C++. Variabel <code>umur</code> menyimpan bilangan bulat, <code>rataRata</code> menyimpan bilangan desimal, <code>nama</code> menyimpan teks, dan <code>sudahLulus</code> menyimpan nilai benar atau salah.</p>
+<ul><li><code>int</code>: bilangan bulat, misalnya <code>12</code>.</li><li><code>float</code> atau <code>double</code>: bilangan pecahan/desimal, misalnya <code>3.5</code>.</li><li><code>string</code>: kumpulan karakter atau teks, misalnya <code>"RPLearn"</code>.</li><li><code>char</code>: satu karakter, misalnya <code>'A'</code>.</li><li><code>bool</code>: nilai logika <code>true</code> atau <code>false</code>.</li></ul>
+<p><b>Konstanta</b> adalah nilai yang tidak dimaksudkan untuk diubah setelah ditetapkan. Dalam C++, konstanta dapat ditulis menggunakan <code>const</code>.</p>
+<pre class="code"><code>const double PAJAK = 0.11;</code></pre>
+<p>Gunakan nama yang menjelaskan isi data, seperti <code>totalHarga</code> atau <code>jumlahSiswa</code>. Hindari nama yang terlalu umum seperti <code>x</code> jika konteksnya dapat dibuat lebih jelas.</p></section>
+<section class="lesson-section"><h2>3. Operator dan ekspresi</h2>
+<p>Operator adalah simbol yang memberi tahu program operasi apa yang harus dilakukan. Gabungan nilai, variabel, dan operator disebut <b>ekspresi</b>.</p>
+<ul><li><b>Aritmetika:</b> <code>+</code> penjumlahan, <code>-</code> pengurangan, <code>*</code> perkalian, <code>/</code> pembagian, dan <code>%</code> sisa bagi.</li><li><b>Perbandingan:</b> <code>==</code>, <code>!=</code>, <code>&gt;</code>, <code>&lt;</code>, <code>&gt;=</code>, dan <code>&lt;=</code>. Hasilnya berupa nilai benar atau salah.</li><li><b>Logika:</b> <code>&amp;&amp;</code> (AND), <code>||</code> (OR), dan <code>!</code> (NOT).</li><li><b>Penugasan:</b> <code>=</code> memberikan nilai ke variabel; <code>+=</code> menambahkan nilai ke isi variabel.</li></ul>
+<pre class="code"><code>int a = 10;
+int b = 3;
+int hasilBagi = a / b;  // 3 pada pembagian bilangan bulat
+int sisa = a % b;       // 1
+bool cukup = a &gt;= 8;    // true</code></pre>
+<p>Perhatikan pembagian bilangan bulat: pada contoh C++ di atas, <code>10 / 3</code> menghasilkan <code>3</code>, bukan <code>3.33</code>. Jika membutuhkan hasil desimal, gunakan tipe data pecahan, misalnya <code>double</code>.</p></section>
+<section class="lesson-section"><h2>4. Percabangan: membuat keputusan</h2>
+<p>Percabangan membuat program memilih tindakan berdasarkan kondisi. Struktur <code>if</code> menjalankan blok ketika kondisi benar. <code>else</code> menyediakan tindakan alternatif ketika kondisi salah. Jika ada beberapa kemungkinan, kita dapat menggunakan <code>else if</code>.</p>
+<pre class="code"><code>int nilai = 82;
+if (nilai &gt;= 75) {
+    cout &lt;&lt; "Lulus";
+} else {
+    cout &lt;&lt; "Belum lulus";
+}</code></pre>
+<p>Jika <code>nilai</code> adalah 82, kondisi <code>nilai &gt;= 75</code> bernilai benar sehingga program menampilkan “Lulus”. Jika nilainya 60, program menjalankan bagian <code>else</code>.</p>
+<p><b>Contoh dengan beberapa kondisi:</b></p><pre class="code"><code>int suhu = 31;
+if (suhu &gt;= 35) {
+    cout &lt;&lt; "Panas";
+} else if (suhu &gt;= 25) {
+    cout &lt;&lt; "Hangat";
+} else {
+    cout &lt;&lt; "Sejuk";
+}</code></pre>
+<p>Urutan kondisi perlu diperhatikan. Program memeriksa kondisi dari atas ke bawah dan menjalankan cabang pertama yang bernilai benar.</p></section>
+<section class="lesson-section"><h2>5. Perulangan: menjalankan instruksi berulang</h2>
+<p>Perulangan digunakan ketika langkah yang sama perlu dilakukan beberapa kali. Perulangan mengurangi penulisan instruksi yang berulang secara manual.</p>
+<p><b>Perulangan <code>for</code></b> umum digunakan ketika jumlah pengulangan diketahui.</p><pre class="code"><code>for (int i = 1; i &lt;= 5; i++) {
+    cout &lt;&lt; i &lt;&lt; endl;
+}</code></pre>
+<p>Alurnya: <code>i</code> dimulai dari 1; kondisi <code>i &lt;= 5</code> diperiksa; isi perulangan dijalankan; lalu <code>i</code> bertambah satu. Ketika <code>i</code> menjadi 6, kondisi salah dan perulangan berhenti.</p>
+<p><b>Perulangan <code>while</code></b> memeriksa kondisi sebelum menjalankan isi perulangan. Bentuk ini cocok ketika jumlah pengulangan bergantung pada suatu kondisi.</p><pre class="code"><code>int hitung = 1;
+while (hitung &lt;= 3) {
+    cout &lt;&lt; "Percobaan ke-" &lt;&lt; hitung &lt;&lt; endl;
+    hitung++;
+}</code></pre>
+<p>Pastikan ada perubahan yang dapat membuat kondisi berhenti menjadi salah. Jika tidak, program dapat mengalami <i>infinite loop</i> atau perulangan tanpa akhir.</p></section>
+<section class="lesson-section"><h2>6. Fungsi: membagi program menjadi bagian kecil</h2>
+<p>Fungsi adalah blok kode yang diberi nama dan dapat dipanggil ketika dibutuhkan. Fungsi membantu program lebih terstruktur, mengurangi pengulangan kode, dan memudahkan pengujian.</p>
+<pre class="code"><code>int tambah(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    int hasil = tambah(4, 3);
+    cout &lt;&lt; hasil; // 7
+}</code></pre>
+<ul><li><b>Nama fungsi:</b> <code>tambah</code>, yaitu nama untuk memanggil fungsi.</li><li><b>Parameter:</b> <code>a</code> dan <code>b</code>, yaitu variabel penerima data.</li><li><b>Argumen:</b> <code>4</code> dan <code>3</code>, yaitu nilai yang dikirim saat fungsi dipanggil.</li><li><b>Nilai kembali:</b> <code>return a + b</code>, yaitu hasil yang dikirim kembali ke pemanggil.</li></ul>
+<p>Fungsi juga dapat tidak mengembalikan nilai. Dalam C++, fungsi seperti itu menggunakan tipe <code>void</code>.</p></section>
+<section class="lesson-section"><h2>7. Array: menyimpan banyak nilai sejenis</h2>
+<p>Array adalah struktur data untuk menyimpan sejumlah nilai dengan tipe yang sama dalam satu nama variabel. Setiap nilai diakses menggunakan indeks. Pada banyak bahasa pemrograman, indeks array dimulai dari 0.</p>
+<pre class="code"><code>int nilai[4] = {80, 85, 90, 75};
+cout &lt;&lt; nilai[0]; // 80
+cout &lt;&lt; nilai[2]; // 90</code></pre>
+<p><code>nilai[0]</code> mengakses elemen pertama, sedangkan <code>nilai[2]</code> mengakses elemen ketiga. Mengakses indeks di luar batas array dapat menyebabkan kesalahan atau perilaku program yang tidak diharapkan.</p>
+<p>Array berguna, misalnya, untuk menyimpan nilai beberapa siswa sehingga data dapat diproses menggunakan perulangan.</p></section>
+<section class="lesson-section"><h2>8. Menyusun solusi sebelum menulis kode</h2>
+<p>Program yang baik dimulai dari pemahaman masalah. Tentukan data yang dibutuhkan, hasil yang diharapkan, dan langkah untuk mengubah input menjadi output. Langkah solusi dapat ditulis sebagai algoritma atau pseudocode sebelum diterjemahkan ke bahasa pemrograman.</p>
+<p><b>Studi kasus — menghitung rata-rata tiga nilai:</b></p><pre class="code"><code>MULAI
+  Baca nilai1, nilai2, nilai3
+  total = nilai1 + nilai2 + nilai3
+  rataRata = total / 3
+  Tampilkan rataRata
+SELESAI</code></pre>
+<p>Dengan nilai 80, 90, dan 70, totalnya adalah 240 dan rata-ratanya 80. Pseudocode tidak terikat pada aturan sintaks bahasa tertentu sehingga dapat digunakan untuk merancang solusi sebelum coding.</p></section>
+<section class="lesson-section"><h2>9. Membaca dan menelusuri alur program</h2>
+<p><b>Tracing</b> adalah kegiatan menelusuri jalannya program langkah demi langkah untuk mengetahui perubahan nilai variabel dan hasil yang dihasilkan. Cara ini membantu menemukan kesalahan logika.</p>
+<p>Perhatikan potongan kode berikut:</p><pre class="code"><code>int total = 0;
+for (int i = 1; i &lt;= 3; i++) {
+    total = total + i;
+}
+cout &lt;&lt; total;</code></pre>
+<p>Perubahan nilai <code>total</code> adalah: awalnya 0, setelah iterasi pertama menjadi 1, iterasi kedua menjadi 3, dan iterasi ketiga menjadi 6. Output akhirnya adalah <code>6</code>.</p></section>
+<section class="lesson-section"><h2>10. Kesalahan umum saat belajar pemrograman</h2>
+<ul><li><b>Kesalahan sintaks:</b> penulisan kode tidak mengikuti aturan bahasa, misalnya lupa titik koma pada C++. Periksa pesan kesalahan dari compiler atau editor.</li><li><b>Kesalahan logika:</b> program berjalan tetapi hasilnya tidak sesuai. Telusuri nilai variabel dan kondisi dengan tracing.</li><li><b>Kesalahan tipe data:</b> memilih tipe yang tidak sesuai, misalnya menyimpan nilai pecahan ke tipe bilangan bulat sehingga bagian desimal dapat hilang.</li><li><b>Infinite loop:</b> kondisi perulangan tidak pernah menjadi salah. Periksa perubahan variabel pengendali dan kondisi berhenti.</li><li><b>Nama variabel tidak jelas:</b> gunakan nama yang menggambarkan data agar kode mudah dibaca.</li></ul>
+<p>Ketika menemukan kesalahan, baca pesan error, periksa baris yang disebutkan, ubah satu hal pada satu waktu, lalu jalankan kembali program.</p></section>
+<section class="lesson-section"><h2>11. Latihan praktik bertahap</h2>
+<p>Cobalah mengerjakan latihan berikut. Mulai dari menuliskan algoritma, kemudian implementasikan menggunakan bahasa pemrograman yang sedang dipelajari.</p>
+<ol><li><b>Latihan dasar:</b> buat variabel untuk menyimpan nama, umur, dan rata-rata nilai seorang siswa. Pilih tipe data yang sesuai.</li><li><b>Latihan operator:</b> buat program yang menerima dua bilangan, lalu menampilkan hasil penjumlahan, pengurangan, perkalian, dan pembagian.</li><li><b>Latihan percabangan:</b> buat algoritma untuk menentukan apakah bilangan yang dimasukkan pengguna termasuk genap atau ganjil. Petunjuk: gunakan operator sisa bagi <code>%</code>.</li><li><b>Latihan perulangan:</b> ubah contoh <code>for</code> agar menampilkan angka 2, 4, 6, 8, dan 10.</li><li><b>Latihan fungsi:</b> buat fungsi yang menerima harga dan jumlah barang, lalu mengembalikan total pembayaran.</li><li><b>Latihan array:</b> simpan lima nilai siswa dalam array, lalu hitung jumlah seluruh nilai menggunakan perulangan.</li><li><b>Mini proyek:</b> buat program sederhana untuk menghitung rata-rata tiga nilai dan menampilkan keterangan “Tuntas” jika rata-rata minimal 75.</li></ol>
+</section>
+<section class="lesson-section"><h2>12. Cek pemahaman</h2><p>Coba jawab pertanyaan berikut sebelum membuka pembahasannya.</p>
+<details class="quiz-item"><summary>Apa perbedaan input, process, dan output?</summary><p>Input adalah data yang diterima, process adalah pengolahan data, dan output adalah hasil yang diberikan program.</p></details>
+<details class="quiz-item"><summary>Tipe data apa yang sesuai untuk menyimpan status aktif atau tidak aktif?</summary><p>Boolean atau <code>bool</code>, karena nilainya berupa benar atau salah.</p></details>
+<details class="quiz-item"><summary>Apa perbedaan operator <code>=</code> dan <code>==</code>?</summary><p><code>=</code> digunakan untuk memberikan nilai ke variabel, sedangkan <code>==</code> digunakan untuk membandingkan apakah dua nilai sama.</p></details>
+<details class="quiz-item"><summary>Kapan perulangan for biasanya digunakan?</summary><p>Ketika jumlah pengulangan diketahui atau dapat ditentukan sejak awal.</p></details>
+<details class="quiz-item"><summary>Apa risiko jika kondisi while tidak pernah menjadi salah?</summary><p>Program dapat mengalami infinite loop atau perulangan tanpa akhir.</p></details>
+<details class="quiz-item"><summary>Apa manfaat menggunakan fungsi?</summary><p>Fungsi membuat kode lebih terstruktur, dapat digunakan kembali, dan lebih mudah diuji serta dipelihara.</p></details>
+</section>
+<section class="lesson-section"><h2>Menyusun program kecil secara bertahap</h2><p>Contoh program nilai siswa dapat dibagi menjadi beberapa tugas: menerima daftar nilai, menghitung total, menentukan rata-rata, lalu memilih predikat berdasarkan rentang nilai. Pecah masalah menjadi fungsi kecil ketika tiap bagian memiliki tanggung jawab yang jelas.</p><p>Uji program dengan data biasa, daftar kosong, nilai minimum/maksimum, dan masukan yang tidak valid. Perhatikan tipe data agar pembagian menghasilkan nilai yang diharapkan. Beri nama variabel yang menjelaskan isi dan hindari menyalin logika yang sama berkali-kali.</p></section><section aria-labelledby="summary-heading" class="lesson-summary"><h2 id="summary-heading">Ringkasan Materi</h2><ul><li>Program mengikuti alur input, process, dan output untuk menyelesaikan suatu masalah.</li><li>Variabel, konstanta, dan tipe data membantu menyimpan serta mengelola nilai.</li><li>Operator mengolah nilai; percabangan memilih tindakan berdasarkan kondisi; perulangan menjalankan instruksi berulang.</li><li>Fungsi membagi program menjadi bagian yang dapat digunakan kembali, sedangkan array menyimpan kumpulan nilai.</li><li>Rancang logika dan telusuri alur program sebelum serta sesudah menulis kode.</li></ul></section><div aria-label="Navigasi materi" class="lesson-nav"><span><a href="pengenalan-rpl.html">← Pengenalan RPL</a></span><span><a href="algoritma.html">Algoritma &amp; Flowchart →</a></span></div></div></section>
+</main></div><footer><h2>RPLearn</h2><p>Belajar Rekayasa Perangkat Lunak dengan Lebih Mudah</p><strong>RPLearn — Developed by Wahyu</strong></footer><script src="../js/script.js"></script></body></html>
